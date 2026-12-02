@@ -238,3 +238,6 @@ historical (and other) resources that already exist. These include:
 - Mastodon user `@vindarel <https://framapiaf.org/@vindarel>`_ kindly
   sent me several links to their work, including the `Common Lisp
   Cookbook </2026/05/22/the-common-lisp-cookbook/>`_.
+- `Paolo Amoroso <https://fosstodon.org/@amoroso>`_ also pointed me at
+  the rather wonderful `Programming languages: History and
+  fundamentals </2026/12/02/programming-languages-history-and-fundamentals/>`_.
