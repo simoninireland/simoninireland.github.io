@@ -1,5 +1,101 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about history)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/history.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Fri, 07 Aug 2026 09:08:09 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Early LISP history 1956--1959</title><link>https://simondobson.org/2025/11/07/early-lisp-history-11956-19591/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-orgbb236cc" class="outline-2"&gt;
+<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about history)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/history.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Wed, 02 Dec 2026 09:59:51 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Programming languages: History and fundamentals</title><link>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org3a07036" class="outline-2"&gt;
+&lt;h2 id="org3a07036"&gt;Programming languages: History and fundamentals&lt;/h2&gt;
+&lt;div class="outline-text-2" id="text-org3a07036"&gt;
+&lt;p&gt;
+Jean Sammet. &lt;i&gt;Programming languages: History and fundamentals&lt;/i&gt;.
+Prentice-Hall Series in Autonomic Computation.
+Prentice-Hall. 1969.
+&lt;/p&gt;
+
+&lt;p&gt;
+I love books like this, written before their material really came
+into clear view. This is the earliest "comparative programming
+linguistics" book I know of, trying to review the entire state of
+the art in design, implementation, and thinking about languages.
+An impressive breadth that no-one would attempt nowadays, even
+though today's language feature landscape is a lot less varied.
+&lt;/p&gt;
+
+&lt;p&gt;
+Many (most!) of the languages described are now essentially
+unknown, and one would need access to a very rich library in order
+to find the primary literature that describes them. But there is
+extensive coverage of ALGOL, FORTRAN, COBOL, and (to a lesser
+extent) LISP – all in capital letters, of course.
+&lt;/p&gt;
+
+&lt;p&gt;
+The Lisp dealt with is Lisp 1.5 which still maintained the planned
+distinction between data ("S-") and program ("M-") forms – the
+loss of which turned out to be so characteristic of Lisp going
+forward, and whose significance was somewhat clear even in the
+early days:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+Lisp is the only higher-level language (in this book) in which the
+internal representation of the program is defined to be exactly the
+same as that of the data: this makes it possible for a program &lt;i&gt;X&lt;/i&gt; to
+create and execute a program &lt;i&gt;Y&lt;/i&gt; or to operate upon itself.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+The author is otherwise quite scathing about the notation,
+especially for maths, but is somewhat impressed by garbage
+collection:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+It must be pointed out that this technique is a controversial one and
+has a profound effect on the efficiency of the running system; however,
+from a pure language viewpoint, the most significant factor is that
+the user is freed from the responsibility of doing this.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+And this is contrasted with the manual approaches of IPL and L&lt;sup&gt;6&lt;/sup&gt;:
+two languages dealt with earlier in the book that are now
+forgotten.
+&lt;/p&gt;
+
+&lt;p&gt;
+The really interesting thing, though, is that as well as Lisp 1.5
+Sammet deals extensively with Lisp 2 – a language that tried to
+marry Lisp ideas with the syntax of ALGOL 60, and which
+disappeared without a trace despite being "designed for a
+professional programmer". (In fact the section on Lisp 2 is
+&lt;i&gt;longer&lt;/i&gt; than that on Lisp 1.5.) This of course misses the whole
+point of having program and data the same, and really just tries
+to build a list processing system with a familiar syntax – and
+familiar limitations.
+&lt;/p&gt;
+
+&lt;p&gt;
+I can't resist one last quotation, because I suspect it's
+something many reading this material will find complementary –
+even though it really wasn't intended to be:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+Lisp is unique among programming languages in every possible way, but
+its use has been limited to a relatively few diligent people who can
+cope with its notational inconveniences.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+I can't express how happy I am to have read this book, and to
+have a copy in my University library for when I want to return to
+it. Thanks to &lt;a href="https://fosstodon.org/@amoroso"&gt;Paolo Amoroso&lt;/a&gt; for pointing me to it.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description><category>history</category><category>lisp</category><category>project:lisp-bibliography</category><guid>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</guid><pubDate>Wed, 02 Dec 2026 09:26:19 GMT</pubDate></item><item><title>Early LISP history 1956--1959</title><link>https://simondobson.org/2025/11/07/early-lisp-history-11956-19591/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-orgbb236cc" class="outline-2"&gt;
 &lt;h2 id="orgbb236cc"&gt;Early LISP history (1956–1959)&lt;/h2&gt;
 &lt;div class="outline-text-2" id="text-orgbb236cc"&gt;
 &lt;p&gt;
@@ -350,16 +446,4 @@ Incidentally, the rest of the top-ten first .com domains can be
 found &lt;a href="https://www.theguardian.com/media/pda/2008/dec/22/internet-domains"&gt;here&lt;/a&gt;.
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description><category>history</category><category>internet</category><category>lisp</category><category>til</category><guid>https://simondobson.org/2024/01/02/til-the-first-ever-com-domain/</guid><pubDate>Tue, 02 Jan 2024 11:44:10 GMT</pubDate></item><item><title>When not to return a library book</title><link>https://simondobson.org/2012/05/08/library-book/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;p&gt;Beware of books bearing illnesses.
-
-&lt;!--more--&gt;
-
-I recently read &lt;em&gt;Hindenburg: the wooden titan&lt;/em&gt;, John Wheeler-Bennet's biography of the presidency of the man who ushered Hitler into power. It's an interesting book, written just after Hindenburg's death and so before the second world war and the realisation of exactly what had been brought forth. You can also find &lt;a href="http://www.vqronline.org/articles/1937/summer/hoover-wooden-titan/" target="_blank"&gt;contemporary book reviews online&lt;/a&gt; which are likewise fascinating in what they don't know. It really brings home AJP Taylor's comment (in &lt;em&gt;The struggle for mastery in Europe&lt;/em&gt;) that that hardest thing about the study of history to to remember that events now long in the past once lay in the future.
-
-&lt;a href="http://blogs.cs.st-andrews.ac.uk/simondobson/files/2012/05/2012-03-17-17.12.12-e1336223919163.jpg"&gt;&lt;img class="alignleft size-medium wp-image-1138" title="Bookplate" src="http://blogs.cs.st-andrews.ac.uk/simondobson/files/2012/05/2012-03-17-17.12.12-e1336223919163-190x300.jpg" alt="" width="190" height="300"&gt;&lt;/a&gt;What was unexpectedly fascinating was the bookplate in the front of the volume I borrowed from the university library, which was published in 1937. (I think it's a first edition.) The top half is fairly standard, but the bottom part describes something you wouldn't expect to find &lt;em&gt;&lt;/em&gt;in a library book:
-
-&lt;em&gt;"A person shall not return any public library book which he knows to have been exposed to infection from a notifiable disease ... [including] smallpox, cholera, diphtheria, ..."&lt;/em&gt;
-
-And so on. The list of diseases includes things against which we are now routinely vaccinated (diphtheria, tuberculosis), those we haven't seen in the UK in my lifetime (typhus), and those most people would now brush-off with a course of antibiotics (flu, pneumonia). Except, of course, that at the time there was far less vaccination and no antibiotics at all, since &lt;a href="https://en.wikipedia.org/wiki/Penicillin" target="_blank"&gt;mass production didn't start until the 1940's&lt;/a&gt;.
-
-So as well as being an observation of a period in history from a point in time from which its significance was only poorly understood, this book is a time capsule from a period when diseases were a lot bigger and broader threat than they are now.&lt;/p&gt;</description><category>history</category><guid>https://simondobson.org/2012/05/08/library-book/</guid><pubDate>Tue, 08 May 2012 07:00:55 GMT</pubDate></item></channel></rss>
+&lt;/div&gt;</description><category>history</category><category>internet</category><category>lisp</category><category>til</category><guid>https://simondobson.org/2024/01/02/til-the-first-ever-com-domain/</guid><pubDate>Tue, 02 Jan 2024 11:44:10 GMT</pubDate></item></channel></rss>

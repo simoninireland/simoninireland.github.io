@@ -1,5 +1,101 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about lisp)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/lisp.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Fri, 07 Aug 2026 10:45:18 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Unexpected (to me) behaviour in Lisp sub-typing</title><link>https://simondobson.org/2026/08/07/strange-behaviour-in-lisp-sub-typing/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org34c1854" class="outline-2"&gt;
+<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about lisp)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/lisp.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Wed, 02 Dec 2026 09:59:51 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Programming languages: History and fundamentals</title><link>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org3a07036" class="outline-2"&gt;
+&lt;h2 id="org3a07036"&gt;Programming languages: History and fundamentals&lt;/h2&gt;
+&lt;div class="outline-text-2" id="text-org3a07036"&gt;
+&lt;p&gt;
+Jean Sammet. &lt;i&gt;Programming languages: History and fundamentals&lt;/i&gt;.
+Prentice-Hall Series in Autonomic Computation.
+Prentice-Hall. 1969.
+&lt;/p&gt;
+
+&lt;p&gt;
+I love books like this, written before their material really came
+into clear view. This is the earliest "comparative programming
+linguistics" book I know of, trying to review the entire state of
+the art in design, implementation, and thinking about languages.
+An impressive breadth that no-one would attempt nowadays, even
+though today's language feature landscape is a lot less varied.
+&lt;/p&gt;
+
+&lt;p&gt;
+Many (most!) of the languages described are now essentially
+unknown, and one would need access to a very rich library in order
+to find the primary literature that describes them. But there is
+extensive coverage of ALGOL, FORTRAN, COBOL, and (to a lesser
+extent) LISP – all in capital letters, of course.
+&lt;/p&gt;
+
+&lt;p&gt;
+The Lisp dealt with is Lisp 1.5 which still maintained the planned
+distinction between data ("S-") and program ("M-") forms – the
+loss of which turned out to be so characteristic of Lisp going
+forward, and whose significance was somewhat clear even in the
+early days:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+Lisp is the only higher-level language (in this book) in which the
+internal representation of the program is defined to be exactly the
+same as that of the data: this makes it possible for a program &lt;i&gt;X&lt;/i&gt; to
+create and execute a program &lt;i&gt;Y&lt;/i&gt; or to operate upon itself.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+The author is otherwise quite scathing about the notation,
+especially for maths, but is somewhat impressed by garbage
+collection:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+It must be pointed out that this technique is a controversial one and
+has a profound effect on the efficiency of the running system; however,
+from a pure language viewpoint, the most significant factor is that
+the user is freed from the responsibility of doing this.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+And this is contrasted with the manual approaches of IPL and L&lt;sup&gt;6&lt;/sup&gt;:
+two languages dealt with earlier in the book that are now
+forgotten.
+&lt;/p&gt;
+
+&lt;p&gt;
+The really interesting thing, though, is that as well as Lisp 1.5
+Sammet deals extensively with Lisp 2 – a language that tried to
+marry Lisp ideas with the syntax of ALGOL 60, and which
+disappeared without a trace despite being "designed for a
+professional programmer". (In fact the section on Lisp 2 is
+&lt;i&gt;longer&lt;/i&gt; than that on Lisp 1.5.) This of course misses the whole
+point of having program and data the same, and really just tries
+to build a list processing system with a familiar syntax – and
+familiar limitations.
+&lt;/p&gt;
+
+&lt;p&gt;
+I can't resist one last quotation, because I suspect it's
+something many reading this material will find complementary –
+even though it really wasn't intended to be:
+&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;
+Lisp is unique among programming languages in every possible way, but
+its use has been limited to a relatively few diligent people who can
+cope with its notational inconveniences.
+&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;
+I can't express how happy I am to have read this book, and to
+have a copy in my University library for when I want to return to
+it. Thanks to &lt;a href="https://fosstodon.org/@amoroso"&gt;Paolo Amoroso&lt;/a&gt; for pointing me to it.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description><category>history</category><category>lisp</category><category>project:lisp-bibliography</category><guid>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</guid><pubDate>Wed, 02 Dec 2026 09:26:19 GMT</pubDate></item><item><title>Unexpected (to me) behaviour in Lisp sub-typing</title><link>https://simondobson.org/2026/08/07/strange-behaviour-in-lisp-sub-typing/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org34c1854" class="outline-2"&gt;
 &lt;h2 id="org34c1854"&gt;Unexpected (to me) behaviour in Lisp sub-typing&lt;/h2&gt;
 &lt;div class="outline-text-2" id="text-org34c1854"&gt;
 &lt;p&gt;
@@ -495,28 +591,4 @@ utilities, games, and full-blown science packages and web
 applications. Most have links to the applications' home pages.
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description><category>applications</category><category>lisp</category><category>project:lisp-bibliography</category><guid>https://simondobson.org/2026/05/22/common-lisp-screenshots/</guid><pubDate>Fri, 22 May 2026 11:46:17 GMT</pubDate></item><item><title>The Common Lisp cookbook</title><link>https://simondobson.org/2026/05/22/the-common-lisp-cookbook/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-orgf1d1f85" class="outline-2"&gt;
-&lt;h2 id="orgf1d1f85"&gt;The Common Lisp cookbook&lt;/h2&gt;
-&lt;div class="outline-text-2" id="text-orgf1d1f85"&gt;
-&lt;p&gt;
-&lt;a href="https://lispcookbook.github.io/cl-cookbook/"&gt;https://lispcookbook.github.io/cl-cookbook/&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p&gt;
-Part tutorial and part recipe site for topics ranging from the
-common (syntax, the &lt;code&gt;loop&lt;/code&gt; macro), to the advanced (packages,
-multi-threaded web application programming, building stand-alone
-binaries). It's extremely thorough in terms of the patterns used
-in real Lisp code.
-&lt;/p&gt;
-
-&lt;p&gt;
-I think the most useful aspect is that the recipes go well beyond
-what's built-in to Lisp and tackle some of the common (and
-not-so-common) packages: the chapter on arrays goes into a couple
-of linear algebra packages, for example. It also has useful
-chapters on development tasks like profiling and continuous
-integration.
-&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;</description><category>advanced-tutorial</category><category>lisp</category><category>project:lisp-bibliography</category><guid>https://simondobson.org/2026/05/22/the-common-lisp-cookbook/</guid><pubDate>Fri, 22 May 2026 11:45:13 GMT</pubDate></item></channel></rss>
+&lt;/div&gt;</description><category>applications</category><category>lisp</category><category>project:lisp-bibliography</category><guid>https://simondobson.org/2026/05/22/common-lisp-screenshots/</guid><pubDate>Fri, 22 May 2026 11:46:17 GMT</pubDate></item></channel></rss>
