@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about lisp)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/lisp.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Wed, 02 Dec 2026 10:12:15 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Programming languages: History and fundamentals</title><link>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-orgf034422" class="outline-2"&gt;
-&lt;h2 id="orgf034422"&gt;Programming languages: History and fundamentals&lt;/h2&gt;
-&lt;div class="outline-text-2" id="text-orgf034422"&gt;
+<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about lisp)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/lisp.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Fri, 04 Dec 2026 11:39:31 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>Programming languages: History and fundamentals</title><link>https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org2700950" class="outline-2"&gt;
+&lt;h2 id="org2700950"&gt;Programming languages: History and fundamentals&lt;/h2&gt;
+&lt;div class="outline-text-2" id="text-org2700950"&gt;
 &lt;p&gt;
-Jean Sammet. &lt;i&gt;Programming languages: History and fundamentals&lt;/i&gt;.
+Jean Sammet. &lt;i&gt;&lt;a href="https://openlibrary.org/works/OL7269394W/Programming_Languages?edition=key%3A/books/OL58667994M"&gt;Programming languages: History and fundamentals&lt;/a&gt;&lt;/i&gt;.
 Prentice-Hall Series in Automatic Computation.
 Prentice-Hall. 1969.
 &lt;/p&gt;
