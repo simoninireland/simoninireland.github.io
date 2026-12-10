@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about tutorial)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/tutorial.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Fri, 07 Aug 2026 09:12:09 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>A road to Lisp -- Which Lisp?</title><link>https://simondobson.org/2026/08/07/a-road-to-lisp-which-lisp/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-org4511ed2" class="outline-2"&gt;
-&lt;h2 id="org4511ed2"&gt;A road to Lisp: Which Lisp?&lt;/h2&gt;
-&lt;div class="outline-text-2" id="text-org4511ed2"&gt;
+<?xml-stylesheet type="text/xsl" href="../assets/xml/rss.xsl" media="all"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Simon Dobson (Posts about tutorial)</title><link>https://simondobson.org/</link><description></description><atom:link href="https://simondobson.org/categories/tutorial.xml" rel="self" type="application/rss+xml"></atom:link><language>en</language><copyright>Contents © 2026 &lt;a href="mailto:simoninireland@gmail.com"&gt;Simon Dobson&lt;/a&gt; </copyright><lastBuildDate>Thu, 10 Dec 2026 14:06:15 GMT</lastBuildDate><generator>Nikola (getnikola.com)</generator><docs>http://blogs.law.harvard.edu/tech/rss</docs><item><title>A road to Lisp -- Which Lisp?</title><link>https://simondobson.org/2026/08/07/a-road-to-lisp-which-lisp/</link><dc:creator>Simon Dobson</dc:creator><description>&lt;div id="outline-container-orgccd0662" class="outline-2"&gt;
+&lt;h2 id="orgccd0662"&gt;A road to Lisp: Which Lisp?&lt;/h2&gt;
+&lt;div class="outline-text-2" id="text-orgccd0662"&gt;
 &lt;p&gt;
 &lt;a href="https://scotto.me/blog/2026-07-17-which-lisp/"&gt;A Road to Lisp: Which Lisp&lt;/a&gt;
 &lt;/p&gt;
@@ -15,7 +15,7 @@ dialect (which of course it is).
 &lt;/p&gt;
 
 &lt;p&gt;
-Does the choice too make initially matter?
+Does the choice you make initially matter?
 &lt;/p&gt;
 
 &lt;blockquote&gt;
