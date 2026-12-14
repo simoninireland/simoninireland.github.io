@@ -9,11 +9,17 @@
 #+begin: sd/bibliography :key category :value submitted
 <<citeproc_bib_item_1>>Jiawei Luo, Di Wu, Simon Dobson, and Blesson Varghese.  /SparseLoom: Multi-DNN Inference of Sparse Models on Edge SoCs/. Submitted to IEEE Transactions on Mobile Computing.
 
-<<citeproc_bib_item_2>>Peter Mann and Simon Dobson.  /Spacetime Message Passing for Endemic Diseases/. Submitted to Physical Review E.
+<<citeproc_bib_item_2>>Juan Ye, Kondwani Paul Chirwa, and Simon Dobson.  /SWP: Shift-Whitened Prototypes for Semi-Supervised Class-Incremental Learning under Distribution Shift/. Submitted to Computer Vision and Pattern Recognition (CVPR 2027).
 
-<<citeproc_bib_item_3>>Alison Johnston, Vincent Lostanlen, Tiago A. Marques, Oliver Metcalf, Danielle Harris, Sophie Palmer, Brontë Stones, Simon Dobson, Steve Buckland, Holger Klinck, and Martin Cox.  /Distance Sampling with Acoustic Classification Confidence Scores/. Submitted to the Journal of Agricultural, Biological and Environmental Statistics.
+<<citeproc_bib_item_3>>Berné Nortier, Jasper van der Kolk, Robert Jankowski, Simon Dobson, M. Ángeles Serrano, Federico Battiston, and Marian Boguñá.  /Latent Geometry Organizes Higher-Order Interaction/. Submitted to Nature Physics.
 
-<<citeproc_bib_item_4>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
+<<citeproc_bib_item_4>>Peter Mann and Simon Dobson.  /Spacetime Message Passing for Endemic Diseases/. Submitted to Physical Review E.
+
+<<citeproc_bib_item_5>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
+
+<<citeproc_bib_item_6>>Alison Johnston, Vincent Lostanlen, Tiago A. Marques, Oliver Metcalf, Danielle Harris, Sophie Palmer, Brontë Stones, Simon Dobson, Steve Buckland, Holger Klinck, and Martin Cox.  /Distance Sampling with Acoustic Classification Confidence Scores/. Submitted to the Journal of Agricultural, Biological and Environmental Statistics.
+
+<<citeproc_bib_item_7>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
 #+end:
 
 ** Books
@@ -178,8 +184,6 @@
 <<citeproc_bib_item_76>>Don Goodeve, Simon Dobson, Jonathan Nash, John Davy, Peter Dew, Mourad Kara, and Chris Wadsworth.  /[[https://simondobson.org/softcopy/JPDC-98.pdf][Towards a Model for Shared Data Abstraction with Performance]]/. Journal of Parallel and Distributed Computing *49*, pp.156–167. 1998.
 
 <<citeproc_bib_item_77>>Simon Dobson and Victoria Burrill.  /[[https://dx.doi.org//10.1016/0169-7552(95)00012-V][Lightweight Databases]]/. Computer Networks and ISDN Systems *27*, pp.1009–1015. 1995.
-
-<<citeproc_bib_item_78>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
 #+end:
 
 ** Major conferences
