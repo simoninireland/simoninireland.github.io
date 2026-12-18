@@ -19,7 +19,9 @@
 
 <<citeproc_bib_item_6>>Alison Johnston, Vincent Lostanlen, Tiago A. Marques, Oliver Metcalf, Danielle Harris, Sophie Palmer, Brontë Stones, Simon Dobson, Steve Buckland, Holger Klinck, and Martin Cox.  /Distance Sampling with Acoustic Classification Confidence Scores/. Submitted to the Journal of Agricultural, Biological and Environmental Statistics.
 
-<<citeproc_bib_item_7>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
+<<citeproc_bib_item_7>>Anders Indrebbe, Peter Mann, Juan Ye, Simon Dobson, and Lei Fang.  /Scalable Bayesian Non-Parametric Inference of Recurring States in Noisy Network Sequences/. Submitted to Transactions on Machine Learning Research.
+
+<<citeproc_bib_item_8>>Peter Mann and Simon Dobson.  /Age-Targetted Failure in Evolving Networks with Addition and Deletion/. Submitted to Physical Review E.
 #+end:
 
 #+begin: sd/bibliography-by-year :file ~/personal/dict/sd.bib
